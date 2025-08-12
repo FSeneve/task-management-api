@@ -1,0 +1,10 @@
+### POST create todo
+POST http://localhost:5000/api/todos
+Content-Type: application/json
+
+{
+   "title": "Reading a book",
+   "description": "I want to develop a new habit of learning"
+}
+
+###
